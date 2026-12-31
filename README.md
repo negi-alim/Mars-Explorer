@@ -75,7 +75,7 @@ The algorithm uses constraint validation to reject invalid assignments and backt
 
 ## Project Report
 
-The written report provides detailed explanations of the problem formulations, algorithm choices, implementation approaches, sample inputs and outputs, conclusions, and possible improvements for all three problems.
+The written report provides detailed explanations of the problem formulations, algorithm choices, implementation approaches, sample inputs and outputs, conclusions, and possible improvements for all three problems in Farsi.
 
 **Report Title:** *Mars Explorer: AI Algorithms for Pathfinding, Optimization, and Task Scheduling*
 
